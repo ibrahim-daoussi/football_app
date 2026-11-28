@@ -1,0 +1,3 @@
+# Only the app itself goes into renv.lock; data scripts and tests run locally
+data-raw/
+tests/

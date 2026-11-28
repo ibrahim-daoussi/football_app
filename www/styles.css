@@ -1,0 +1,277 @@
+/* ---------- Theme ---------- */
+/* The precompiled Bootstrap theme with the app's colours and font on top (see global.R) */
+:root {
+  --bs-primary: #2a78d6;
+  --bs-primary-rgb: 42, 120, 214;
+  --bs-link-color: #2a78d6;
+  --bs-link-color-rgb: 42, 120, 214;
+  --bs-link-hover-color: #1d5fb0;
+  --bs-body-color: #0b0b0b;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+}
+
+.btn-primary {
+  --bs-btn-bg: #2a78d6;
+  --bs-btn-border-color: #2a78d6;
+  --bs-btn-hover-bg: #1d5fb0;
+  --bs-btn-hover-border-color: #1d5fb0;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #2a78d6;
+  --bs-btn-border-color: #2a78d6;
+  --bs-btn-hover-bg: #2a78d6;
+  --bs-btn-hover-border-color: #2a78d6;
+  --bs-btn-active-bg: #1d5fb0;
+}
+
+.form-check-input:checked {
+  background-color: #2a78d6;
+  border-color: #2a78d6;
+}
+
+.form-check-input:focus,
+.form-control:focus,
+.form-select:focus {
+  border-color: #86b6ef;
+  box-shadow: 0 0 0 0.2rem rgba(42, 120, 214, 0.25);
+}
+
+.irs--shiny .irs-bar,
+.irs--shiny .irs-from,
+.irs--shiny .irs-to,
+.irs--shiny .irs-single {
+  background-color: #2a78d6;
+  border-color: #2a78d6;
+}
+
+/* ---------- Layout ---------- */
+.bslib-page-navbar > .container-fluid,
+.navbar + .container-fluid {
+  padding-top: 1rem;
+}
+
+.card {
+  border-color: rgba(11, 11, 11, 0.10);
+}
+
+.card-header {
+  font-weight: 600;
+  background: #fcfcfb;
+}
+
+.update-note {
+  color: rgba(255, 255, 255, 0.65) !important;
+  margin-right: 0.75rem;
+}
+
+/* ---------- Value boxes ---------- */
+.vb {
+  min-height: 0;
+}
+
+.vb .value-box-title {
+  font-size: 0.85rem;
+  color: #52514e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vb .value-box-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.vb .value-box-showcase {
+  color: #2a78d6;
+}
+
+.vb .value-box-showcase .bi {
+  font-size: 1.8rem;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table-wrap table {
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0;
+}
+
+.table-wrap th {
+  white-space: nowrap;
+  color: #52514e;
+  font-weight: 600;
+}
+
+.table-wrap td {
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* Long text cells (club lists) may wrap */
+.table-wrap.wrap-text td {
+  white-space: normal;
+}
+
+/* Last-five form badges: letter + colour */
+.form {
+  display: inline-block;
+  width: 1.35rem;
+  height: 1.35rem;
+  line-height: 1.35rem;
+  margin-right: 2px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.form-W { background: #0ca30c; }
+.form-D { background: #898781; }
+.form-L { background: #d03b3b; }
+
+/* Highlight dot in the standings table */
+.dot {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+}
+
+/* ---------- Head-to-head ---------- */
+.h2h-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.h2h-stat {
+  border: 1px solid rgba(11, 11, 11, 0.10);
+  border-radius: 6px;
+  padding: 0.4rem 0.25rem;
+  text-align: center;
+}
+
+.h2h-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.h2h-label {
+  font-size: 0.75rem;
+  color: #52514e;
+}
+
+.h2h-w .h2h-value { color: #006300; }
+.h2h-l .h2h-value { color: #b42318; }
+
+/* ---------- Sources ---------- */
+.sources ul,
+.sources dl {
+  margin-bottom: 0;
+}
+
+.sources li {
+  margin-bottom: 0.35rem;
+}
+
+.sources dt {
+  font-weight: 600;
+}
+
+.sources dd {
+  margin-bottom: 0.5rem;
+  color: #52514e;
+}
+
+/* ---------- Brand ---------- */
+.brand-sub {
+  font-size: 0.8rem;
+  font-weight: 400;
+  opacity: 0.7;
+  margin-left: 0.5rem;
+}
+
+/* ---------- Start page ---------- */
+.start-page {
+  max-width: 78rem;
+}
+
+.hero {
+  padding: 1.5rem 0 1.25rem;
+}
+
+.hero h1 {
+  font-weight: 800;
+  font-size: 2.2rem;
+}
+
+.hero h1 small {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #6b6a65;
+}
+
+.hero .lead {
+  max-width: 50rem;
+  color: #3a3936;
+}
+
+.start-page li {
+  margin-bottom: 0.4rem;
+}
+
+.page-list dt,
+.glossary dt {
+  font-weight: 600;
+}
+
+.page-list dd,
+.glossary dd {
+  color: #52514e;
+  margin-bottom: 0.6rem;
+}
+
+.start-leagues {
+  margin-top: 0.5rem;
+  color: #52514e;
+}
+
+.league-chip {
+  display: inline-block;
+  border: 2px solid;
+  border-radius: 999px;
+  padding: 0.1rem 0.65rem;
+  margin: 0.2rem 0.25rem 0.2rem 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0b0b0b;
+}
+
+.league-chip small {
+  font-weight: 400;
+  color: #6b6a65;
+}
+
+/* Validation messages instead of errors */
+.shiny-output-error-validation {
+  color: #52514e;
+  font-style: italic;
+  padding: 1rem;
+}
